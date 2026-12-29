@@ -11,7 +11,7 @@ With experience in JS technologies, I'm looking to share my knowledge with the p
 <!--START_SECTION:waka-->
 
 ```txt
-From: 27 June 2026 - To: 26 December 2026
+From: 28 June 2026 - To: 27 December 2026
 
 Total Time: 371 hrs 37 mins
 
