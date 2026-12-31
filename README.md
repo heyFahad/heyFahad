@@ -11,20 +11,20 @@ With experience in JS technologies, I'm looking to share my knowledge with the p
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 June 2026 - To: 29 December 2026
+From: 01 July 2026 - To: 30 December 2026
 
-Total Time: 363 hrs 12 mins
+Total Time: 357 hrs 45 mins
 
-TypeScript        142 hrs 10 mins       █████████▓░░░░░░░░░░░░░░░   39.15 %
-Markdown          80 hrs 47 mins        █████▓░░░░░░░░░░░░░░░░░░░   22.24 %
-Other             34 hrs 58 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.63 %
-JSON              30 hrs 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 %
-YAML              23 hrs 16 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.41 %
-Bash              19 hrs 19 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.32 %
-JavaScript        5 hrs 42 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.57 %
-Python            5 hrs 9 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.42 %
-Vue               5 hrs 7 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.41 %
-Text              3 hrs 26 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.95 %
+TypeScript        137 hrs 57 mins       █████████▓░░░░░░░░░░░░░░░   38.56 %
+Markdown          80 hrs 25 mins        █████▓░░░░░░░░░░░░░░░░░░░   22.48 %
+Other             34 hrs 46 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.72 %
+JSON              29 hrs 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 %
+YAML              23 hrs 14 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.49 %
+Bash              19 hrs 19 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   05.40 %
+JavaScript        5 hrs 42 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.60 %
+Python            5 hrs 9 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.44 %
+Vue               5 hrs 7 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.43 %
+Text              3 hrs 26 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.96 %
 ```
 
 <!--END_SECTION:waka-->
